@@ -1,0 +1,23 @@
+/* Trang trí cho các Hộp con để dễ nhìn */
+.the-bai {
+    width: 100px;
+    height: 100px;
+    background-color: #ffcccb;
+    border: 2px solid red;
+    font-weight: bold;
+    text-align: center;
+    /* Lệnh line-height bằng đúng height giúp chữ căn giữa theo chiều dọc */
+    line-height: 100px; 
+}
+
+/* Biến khu vực bọc ngoài thành Thùng cha Flexbox */
+.khu-vuc-flex {
+    border: 3px dashed black; /* Viền đứt quãng để em nhìn rõ ranh giới Thùng cha */
+    padding: 20px;
+    
+    /* 3 Lệnh thao túng không gian */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    flex-direction: column;
+}
